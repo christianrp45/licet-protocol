@@ -7,10 +7,9 @@
 Unlike passwords, biometric templates, or digital signatures — which verify *who you are* — LICET verifies *that you are conscious, uncoerced, and cognitively capable* at the exact moment of authorization.
 
 **Live API:** [licet.dev/v1/](https://licet.dev/v1/)  
-**IACR ePrint:** [2026/110546](https://eprint.iacr.org/2026/110546) (submitted July 13, 2026 — Cryptographic Protocols, CC BY)  
 **Zenodo:** [10.5281/zenodo.21345045](https://doi.org/10.5281/zenodo.21345045) (published July 13, 2026 — CC BY 4.0)  
 **Preprint:** [SSRN 7018458](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7018458) (v2 updated July 2026)  
-**IETF Internet-Draft:** [draft-pereira-licet-human-intent-01](https://datatracker.ietf.org/doc/draft-pereira-licet-human-intent/) (submitted July 2, 2026)  
+**IETF Internet-Draft:** [draft-pereira-licet-human-intent-02](https://datatracker.ietf.org/doc/draft-pereira-licet-human-intent/) (October 2026)  
 **Security gap mitigations:** 11 gaps implemented in code — July 9, 2026  
 **Protocol timestamp:** Bitcoin blockchain via OpenTimestamps — February 25, 2026  
 
@@ -225,10 +224,7 @@ Pereira, C. R. (2026). LICET: A Cryptographic Protocol for Multi-Modal
 Physiological Human-Intent Verification in Autonomous AI Agent Authorization.
 Version 2.0. Zenodo. https://doi.org/10.5281/zenodo.21345045
 
-IACR Cryptology ePrint Archive, Report 2026/110546.
-https://eprint.iacr.org/2026/110546
-
-IETF Internet-Draft: draft-pereira-licet-human-intent-01 (July 2, 2026)
+IETF Internet-Draft: draft-pereira-licet-human-intent-02 (October 2026)
 https://datatracker.ietf.org/doc/draft-pereira-licet-human-intent/
 
 SSRN preprint: Abstract ID 7018458
