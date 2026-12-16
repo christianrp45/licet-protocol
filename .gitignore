@@ -83,3 +83,6 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Instruções internas do projeto (parâmetros, bugs abertos, regras de segurança) — nunca público
+CLAUDE.md
