@@ -112,7 +112,7 @@ The LICET protocol is live at [licet.dev/v1/](https://licet.dev/v1/).
 | GET | `/v1/gdpr/data/{user_id}` | GDPR Art. 15 — right of access (GAP-A05) |
 | DELETE | `/v1/gdpr/erasure/{user_id}` | GDPR Art. 17 / LGPD Art. 18 VI — right to erasure (GAP-A05) |
 
-**Authorization response shape:**
+**Authorization response shape** (abridged; distance values and internal scores are never returned):
 
 ```json
 {
@@ -123,7 +123,7 @@ The LICET protocol is live at [licet.dev/v1/](https://licet.dev/v1/).
   "trust_level": "L1",
   "layer1_ecg": "PASS",
   "layer2_eda": "PASS",
-  "layer3_mahalanobis_d2": 1.43,
+  "layer3_mahalanobis_status": "PASS",
   "biometric_signature": "<Ed25519 base64>",
   "ui_binding_status": "VERIFIED",
   "ui_binding_warning": null,
@@ -140,7 +140,10 @@ The LICET protocol is live at [licet.dev/v1/](https://licet.dev/v1/).
 
 | Source | Signals | Protocol | Trust Level | Status |
 | --- | --- | --- | --- | --- |
-| Apple Watch Series 4+ | ECG (512 Hz), HR, HRV | HealthKit (iOS) | L1 | Spec ready |
+| Samsung Galaxy Watch 6 (native Wear OS app) | Inter-beat intervals, SpO₂ (on-demand, ~3 min) | Samsung Health Sensor SDK → Wearable Data Layer → Android app | L1 | **Working — primary route** |
+| Polar H10 chest strap | RR intervals (ECG-derived) | BLE GATT Heart Rate Profile | L1 | In testing |
+| Android phone + Health Connect | HR, HRV | Health Connect (Android) | L1 | Working (background baseline collection) |
+| Apple Watch Series 4+ | ECG (512 Hz), HR, HRV | HealthKit (iOS) | L1 | iOS client in early development |
 | WHOOP 5 | EDA-SCL, EDA-SCR, skin temp, HR | WHOOP API (continuous) | L1 | In development |
 | Samsung Galaxy Watch 7 | EDA (spot-check), HR, HRV | Health Connect (Android) | L1 | In development |
 | Pixel Watch 2 | HR, HRV | Android Key Attestation + Titan M2 | L2 | Spec ready |
