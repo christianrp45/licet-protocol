@@ -4,10 +4,9 @@
 
 **Autor:** Christian Rodrigues Pereira  
 **Organização:** eColabs  
-**Data:** 13 de julho de 2026 (atualizado — submetido ao arXiv cs.CR)  
+**Data:** 13 de julho de 2026 (atualizado)  
 **URL de referência:** https://licet.dev  
 **Anterioridade:** NeuroTrust_Master_Protocol_v1.pdf.ots — 25/02/2026 (OpenTimestamps)  
-**IACR ePrint:** 2026/110546 (submetido 13/07/2026 — Cryptographic Protocols — CC BY)  
 **Zenodo DOI:** 10.5281/zenodo.21345045 (publicado 13/07/2026 — CC BY 4.0)  
 **IETF Internet-Draft:** draft-pereira-licet-human-intent-01 (submetido 02/07/2026)  
 **SSRN:** Abstract ID 7018458 v2 (atualizado 02/07/2026)
@@ -653,7 +652,7 @@ Complementa os requisitos de responsabilidade médica em contextos onde agentes 
 | **IETF Internet-Draft -01** | draft-pereira-licet-human-intent-01 — submetido 02/07/2026 |
 | **Paper LaTeX v2** | docs/arxiv/licet_protocol.tex — três camadas, Mahalanobis, L0-L3, farmacológico |
 | **PR #97 LF Decentralized Trust** | proof-of-effort (LF-Decentralized-Trust-labs) — submetido 02/07/2026 |
-| **Colaboração CPoE** | David Condrey (Linux Foundation / IETF RATS WG) — caminho de co-autoria aberto via draft-condrey-cpoe-protocol |
+| **Colaboração CPoE** | David Condrey (WritersLogic Inc. / IETF RATS WG) — caminho de co-autoria aberto via draft-condrey-cpoe-protocol |
 | **Registro de marca** | Pendente — INPI Classe 42 |
 | **Organização** | eColabs |
 

@@ -830,7 +830,7 @@ evidências biométricas que o servidor LICET verifica.
 
 **CPoE (Composite Proof of Effort)** | *Prova Composta de Esforço*
 
-Protocolo desenvolvido por David Condrey (Linux Foundation) para provar trabalho humano
+Protocolo desenvolvido por David Condrey (WritersLogic Inc.) para provar trabalho humano
 em sistemas descentralizados. Complementar ao LICET — CPoE foca em padrão de especificação
 (IETF draft + CDDL), LICET foca em implementação de referência em produção.
 
@@ -1605,13 +1605,12 @@ Smartwatch   →→→→   ECG: Quem é você?   →→→→
 **Propriedade Intelectual:**
 - ✅ IETF Internet-Draft: `draft-pereira-licet-human-intent-02`
 - ✅ Preprint SSRN: Abstract ID 7018458
-- ✅ arXiv cs.CR: ID 7765569 — submetido 13/07/2026 (cs.CR + cs.AI + cs.HC, CC BY)
 - ✅ Timestamp blockchain (Bitcoin, OpenTimestamps, 2026-02-25)
 - ✅ Notificação ANPD
 - 🔄 Registro INPI Classe 42 (em andamento)
 
 **Reconhecimento técnico:**
-- ✅ Revisão técnica por David Condrey (Linux Foundation / IETF RATS WG)
+- ✅ Revisão técnica por David Condrey (WritersLogic Inc. / IETF RATS WG)
 - ✅ Alinhamento com RFC 9334 (RATS Architecture)
 - ✅ Discussão ativa no Working Group IETF CPoE
 
@@ -1662,7 +1661,6 @@ Q4 2026
  🔄 Versão 2.1 (CDDL schema, wearable Attester draft)
  🔄 iOS app (HealthKit integration)
  🔄 Primeiros clientes piloto (FinTech)
- ✅ arXiv cs.CR submetido — 13/07/2026 (antecipado de Q4 para Q3)
 
 Q1 2027
  📋 SDK v1.0 para integradores
@@ -1801,7 +1799,7 @@ Se você precisar resumir o LICET em pontos para uma conversa rápida:
 
 7. **O registro imutável:** Hash-chained ledger — cada autorização referencia o hash da anterior. Adulteração retroativa é matematicamente detectável.
 
-8. **O posicionamento:** IETF Internet-Draft — tornamos o LICET um padrão aberto internacional, não um produto fechado. Publicações: Zenodo (DOI 10.5281/zenodo.21345045), IACR ePrint 2026/110546, SSRN 7018458.
+8. **O posicionamento:** IETF Internet-Draft — tornamos o LICET um padrão aberto internacional, não um produto fechado. Publicações: Zenodo (DOI 10.5281/zenodo.21345045), SSRN 7018458.
 
 9. **O custo de ataque:** layer_forgery_cost — informamos ao integrador o quão difícil é forjar cada camada, para que use o LICET com consciência dos riscos.
 

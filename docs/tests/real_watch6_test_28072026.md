@@ -167,5 +167,4 @@ Com Opção B validada, o próximo passo é `licet-wear`:
 ---
 
 *Documento gerado em 28/07/2026. eColabs / LICET Protocol.*  
-*DOI de referência: 10.5281/zenodo.21345045*  
-*IACR ePrint: 2026/110546*
+*DOI de referência: 10.5281/zenodo.21345045*
