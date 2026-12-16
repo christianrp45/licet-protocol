@@ -5,7 +5,8 @@
 *Versão: 1.1 | Data: 2026-07-26 | Autor: Christian Rodrigues Pereira / eColabs*
 *Contexto: Documento de Security Considerations para o IETF draft-pereira-licet-human-intent*
 *Total de gaps identificados: 52 | Dimensões: 7*
-*Revisão 1.1 (26/07/2026): 7 novos gaps identificados via CryptoAudit (leitura formal do código com skill especializada — 6 domínios IACR/NIST/STRIDE). Dois críticos afetam produção imediatamente (CA-01, CA-02).*
+*Revisão 1.1 (26/07/2026): 7 novos gaps identificados via CryptoAudit (leitura formal do código com skill especializada — 6 domínios IACR/NIST/STRIDE). Dois eram críticos (CA-01, CA-02).*
+*Revisão 1.2 (16/12/2026): CA-01 a CA-05 corrigidos em 27/07/2026 (commit b522992); CA-06 e CA-07 corrigidos até 06/10/2026 (ver NEXT_STEPS.md). Tabela de status atualizada abaixo.*
 
 > **Nota sobre enquadramento:** O LICET deve ser consistentemente apresentado como
 > "elevador do custo de subversão" e "evidência técnica de estado fisiológico" —
@@ -21,13 +22,13 @@ Pendente: revisão de auditoria externa, pen test formal, DPIA (GAP-L01).
 
 | Gap | Status | Data | Descrição curta |
 | --- | --- | --- | --- |
-| CA-01 | 🔴 ABERTO CRÍTICO | 26/07 | Admin endpoints sem autenticação — k_m exposto remotamente |
-| CA-02 | 🔴 ABERTO CRÍTICO | 26/07 | k_m retornado em plaintext HTTP em /admin/key/combine |
-| CA-03 | 🔴 ABERTO ALTO | 26/07 | Bypass do GAP-B01: rr_intervals omitidos → HMAC v1 → IP check pulado |
-| CA-04 | 🔴 ABERTO ALTO | 26/07 | eda_scl, eda_scr, skin_temp, tremor, user_id, fitzpatrick fora do HMAC |
-| CA-05 | 🔴 ABERTO ALTO | 26/07 | Sem rate limiting em nenhum endpoint |
-| CA-06 | 🟡 BAIXO | 26/07 | HKDF com salt=None — reduz extração de entropia com k_m fraco |
-| CA-07 | 🟡 MÉDIO | 26/07 | Float-to-string sem normalização no HMAC — risco de incompatibilidade Android |
+| CA-01 | ✅ CORRIGIDO (era CRÍTICO) | 27/07 | Admin endpoints sem autenticação — k_m exposto remotamente |
+| CA-02 | ✅ CORRIGIDO (era CRÍTICO) | 27/07 | k_m retornado em plaintext HTTP em /admin/key/combine |
+| CA-03 | ✅ CORRIGIDO (era ALTO) | 27/07 | Bypass do GAP-B01: rr_intervals omitidos → HMAC v1 → IP check pulado |
+| CA-04 | ✅ CORRIGIDO (era ALTO) | 27/07 | eda_scl, eda_scr, skin_temp, tremor, user_id, fitzpatrick fora do HMAC |
+| CA-05 | ✅ CORRIGIDO (era ALTO) | 27/07 | Sem rate limiting em nenhum endpoint |
+| CA-06 | ✅ CORRIGIDO (era BAIXO) | até 06/10 | HKDF com salt=None — reduz extração de entropia com k_m fraco |
+| CA-07 | ✅ CORRIGIDO (era MÉDIO) | até 06/10 | Float-to-string sem normalização no HMAC — risco de incompatibilidade Android |
 | C01 | ✅ IMPLEMENTADO | 09/07 | Witness `HKDF(k_m, intent_hash)` — não reproductível do ledger |
 | C02 | ✅ IMPLEMENTADO | 09/07 | Ed25519 assimétrico — auditável por terceiros; `GET /signing-key` |
 | C03 | ✅ IMPLEMENTADO | 09/07 | Merkle root + OpenTimestamps (3 calendários); `POST /ledger/timestamp` |

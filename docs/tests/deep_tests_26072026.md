@@ -1,6 +1,11 @@
 # LICET — Testes Profundos de Segurança
 ## Sessão 26/07/2026 — Continuação
 
+> **Nota (16/12/2026):** relatório histórico. V1 (rr_intervals fora do HMAC) e V2 (tríade
+> anticolinérgica) foram corrigidas depois deste teste. V3 (hipotermia) e V4 (clone perfeito do
+> perfil) continuam como limitações documentadas. Estado atual em `NEXT_STEPS.md` e na tabela de
+> status de `docs/research/security-gaps.md`.
+
 **Ambiente:** Produção — https://licet.dev/v1 (revisão licet-00019-kgd)
 **user_id de teste:** christian_watch6_real_v2 (baseline ativo, maturity=0.4)
 
